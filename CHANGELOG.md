@@ -12,7 +12,7 @@
 - Updated ffi to 3.8.2.
 - Updated glib to 2.91.0.
 - Updated libexpat to 2.11.0.
-- Updated vips to 8.19.0.
+- Updated vips to 8.18.8.
 
 ## [4.1.14] - 2026-11-23
 ### Changed
