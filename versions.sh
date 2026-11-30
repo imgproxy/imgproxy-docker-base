@@ -30,7 +30,7 @@ export CAIRO_VERSION=1.18.6
 export FRIBIDI_VERSION=1.0.18
 export PANGO_VERSION=1.58.2
 export LIBRSVG_VERSION=2.63.4
-export VIPS_VERSION=8.19.0
+export VIPS_VERSION=8.18.8
 
 # dev depdendencies
 export LYCHEE_VERSION=0.24.2
