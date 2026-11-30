@@ -1,5 +1,19 @@
 # Changelog
 
+## [4.1.15] - 2026-11-30
+### Changed
+- Updated ffi to 3.8.2.
+- Updated glib to 2.91.0.
+- Updated libexpat to 2.11.0.
+- Updated vips to 8.19.0.
+
+## [4.0.17] - 2026-11-30
+### Changed
+- Updated ffi to 3.8.2.
+- Updated glib to 2.91.0.
+- Updated libexpat to 2.11.0.
+- Updated vips to 8.19.0.
+
 ## [4.1.14] - 2026-11-23
 ### Changed
 - Updated ffi to 3.8.1.
