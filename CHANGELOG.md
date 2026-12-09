@@ -1,5 +1,17 @@
 # Changelog
 
+## [4.1.16] - 2026-12-09
+### Changed
+- Updated go to 1.27.5.
+- Updated ffi to 3.8.3.
+- Updated pango to 1.59.0.
+
+## [4.0.18] - 2026-12-09
+### Changed
+- Updated go to 1.27.5.
+- Updated ffi to 3.8.3.
+- Updated pango to 1.59.0.
+
 ## [4.1.15] - 2026-11-30
 ### Changed
 - Updated ffi to 3.8.2.

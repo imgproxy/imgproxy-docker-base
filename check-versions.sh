@@ -73,6 +73,8 @@ check_version "CAIRO" $CAIRO_VERSION "247"
 check_version "FRIBIDI" $FRIBIDI_VERSION "857"
 check_version "PANGO" $PANGO_VERSION "11783"
 check_version "LIBRSVG" $LIBRSVG_VERSION "5420" '\.9[0-9]$'
-check_version "VIPS" $VIPS_VERSION "5097"
+
+# 8.19.0 has breaking changes, we'll stick with 8.18.8 for now
+# check_version "VIPS" $VIPS_VERSION "5097"
 
 check_version_github "LYCHEE" $LYCHEE_VERSION "lycheeverse/lychee" "lychee-v"
